@@ -39,16 +39,6 @@
 
 ![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=radical\&no-frame=false\&no-bg=true\&margin-w=4)
 
----
-
-## 📂 Projects
-
-🔹 **Sales Data Analysis** – Excel dashboard with insights
-🔹 **COVID-19 Data Analysis** – Python (Pandas, Matplotlib)
-🔹 **Customer Segmentation** – SQL + Python
-🔹 **Power BI Dashboard** – Business insights visualization
-
----
 
 ## 📚 Currently Learning
 

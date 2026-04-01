@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Anshu 👋
 
-<!--
-**anshusingh1092000/anshusingh1092000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst  
+📊 Passionate about turning data into insights  
+💻 Skills: Excel | SQL | Python | Power BI  
+📚 Currently learning Data Analytics  
+🚀 Working on real-world data projects
 
-Here are some ideas to get you started:
+![Excel](https://img.shields.io/badge/Excel-Advanced-green)
+![SQL](https://img.shields.io/badge/SQL-Intermediate-blue)
+![Python](https://img.shields.io/badge/Python-Learning-yellow)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME)
+
+## 📫 Connect with me
+
+LinkedIn: your-link  
+Email: your-email@example.com
+
